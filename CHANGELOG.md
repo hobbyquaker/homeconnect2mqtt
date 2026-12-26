@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.6
+
+### Security
+
+- Dependency update: `ws` 8.23.4 (memory exhaustion through automatic pongs, GHSA-37g9-w4hg-h9qr) and
+  `ip-address` 10.7.8, both used by the MQTT client underneath. Nothing changes in what the adapter does:
+  this version (`--login` and `--dump`) opens no websocket. The release is there so that the Docker image
+  carries the fixed packages.
+
 ## 0.1.5
 
 ### Added
